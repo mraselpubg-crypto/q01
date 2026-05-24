@@ -1,0 +1,34 @@
+# Dependencies & build output
+node_modules/
+dist/
+.output/
+.vinxi/
+.nitro/
+.tanstack/
+.wrangler/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Logs & caches
+*.log
+logs/
+
+# Editor / local tooling
+.cursor/
+.claude/
+.mcp.json
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large audit artifacts (regenerate locally)
+audit-*.png
+
+# Playwright artifacts
+scripts/playwright-artifacts/
